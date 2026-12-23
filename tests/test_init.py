@@ -17,7 +17,7 @@ from homeassistant.const import (
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers import issue_registry as ir
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from custom_components.ha_smg_emh_casa import async_migrate_entry
 from custom_components.ha_smg_emh_casa.api import (
@@ -213,7 +213,8 @@ async def test_upgrade_preserves_registered_sensors(
         import_state.attributes["friendly_name"]
         == f"{MOCK_METER_ID} {expected_import_name}"
     )
-    assert export_state.attributes["friendly_name"] == "PV export"
+    assert registry.async_get(custom_export.entity_id).name == "PV export"
+    assert export_state.attributes["friendly_name"] == f"{MOCK_METER_ID} PV export"
 
 
 @pytest.mark.usefixtures("mock_async_get_data")

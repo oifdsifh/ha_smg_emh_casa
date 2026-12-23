@@ -26,8 +26,6 @@ the readings it exposes. It supports UI setup and local network discovery.
 
 ### Via Marketplace (recommended)
 
-Marketplace installation requires Home Assistant 2026.11 or later.
-
 [![Open EMH CASA in Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=oifdsifh&repository=ha_smg_emh_casa&category=integration)
 
 You can also install EMH CASA directly in Home Assistant.

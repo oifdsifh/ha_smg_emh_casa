@@ -17,8 +17,9 @@ updates:
       interval: "daily"
     exclude-paths:
       - "requirements_test_floor.txt"
-    ignore:
-      # Home Assistant and its generated pytest helper must be updated together.
-      # The helper exact-pins one Home Assistant release and also tracks betas.
-      - dependency-name: "homeassistant"
-      - dependency-name: "pytest-homeassistant-custom-component"
+    groups:
+      # The official pytest plugin requires the matching Home Assistant release.
+      home-assistant:
+        patterns:
+          - "homeassistant"
+          - "pytest-homeassistant"
