@@ -1,6 +1,9 @@
 {
   "domain": "ha_smg_emh_casa",
   "name": "EMH CASA",
+  "categories": [
+    "energy.meters_monitoring"
+  ],
   "codeowners": [
     "@oifdsifh"
   ],
